@@ -1,7 +1,5 @@
-### The Project-MeatyOar Wiki!
-Need help with this application? Go here!
-
-#### Getting Started
+### Get Started Developing!
+Need help with this application? Go here!  
 1. Install an AMP variety.
     1. Windows Users
         1. Install [WAMP](http://www.wampserver.com/en/)
